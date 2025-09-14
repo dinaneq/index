@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KuyShare - Telegram Channel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* General & Typography */
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            line-height: 1.5;
+            color: #333;
+         
+            background-color: #e6e6e6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Telegram Top Bar */
+        .telegram-top-bar {
+            background-color: #527da3;
+            padding: 0.8rem 0;
+            color: #fff;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .top-bar-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .telegram-icon {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .download-button {
+            background-color: #4CAF50;
+            color: #fff;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+
+        .download-button:hover {
+            background-color: #45a049;
+        }
+
+        /* Main Content Area */
+        .main-content {
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 2rem 0;
+            padding-top: 5rem;
+        }
+
+        .card {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            max-width: 450px;
+            width: 90%;
+        }
+
+        .logo-container {
+            margin-bottom: 2rem;
+        }
+        
+        /* Using a placeholder image from a service */
+        .kuyshare-logo {
+            max-width: 150px;
+            height: auto;
+            display: block;
+            margin: 0 auto 5px auto;
+        }
+        
+        .copyright {
+            font-size: 0.7rem;
+            color: #999;
+            display: block;
+            margin-top: 5px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-top: 0;
+            margin-bottom: 0.5rem;
+            color: #222;
+        }
+
+        .subscribers {
+            color: #6a6a6a;
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+        }
+
+        .description {
+            font-size: 1rem;
+            margin-bottom: 0.7rem;
+            color: #444;
+        }
+
+        .donation-info {
+            font-size: 0.95rem;
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+            color: #444;
+        }
+
+        .donation-info a {
+            color: #007bff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .donation-info a:hover {
+            text-decoration: underline;
+        }
+
+        .view-in-telegram-button {
+            display: inline-block;
+            background-color: #54a9eb;
+            color: #fff;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.05rem;
+            margin-bottom: 1.5rem;
+            transition: background-color 0.3s ease;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .view-in-telegram-button:hover {
+            background-color: #4592d3;
+        }
+
+        .preview-text {
+            font-size: 0.9rem;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+
+        .info-text {
+            font-size: 0.9rem;
+            color: #6a6a6a;
+            line-height: 1.4;
+        }
+
+        .info-text strong {
+            font-weight: 700;
+            color: #333;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 600px) {
+            .telegram-top-bar {
+                padding: 0.6rem 0;
+            }
+            .download-button {
+                padding: 0.4rem 0.8rem;
+                font-size: 0.8rem;
+            }
+            .main-content {
+                padding-top: 4rem;
+            }
+            .card {
+                padding: 2rem 1rem;
+                width: 95%;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+            .kuyshare-logo {
+                max-width: 120px;
+            }
+            .view-in-telegram-button {
+                padding: 0.7rem 1.8rem;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="telegram-top-bar">
+        <div class="container top-bar-content">
+            <a href="https://telegram.org/dl" class="telegram-icon">
+                <img src="https://cdn.shopify.com/s/files/1/0678/7111/3535/files/Telegram-Logo.png?v=1753705310" alt="Telegram Logo" style="height: 24px; vertical-align: middle;"> Telegram
+            </a>
+            <a href="https://telegram.org/dl" class="download-button">DOWNLOAD</a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="card">
+            <div class="logo-container">
+                <img src="https://qu.ax/zSHOu.jpg" alt="KuyShare Logo" class="kuyshare-logo">
+            </div>
+
+            <h1>KuyShare</h1>
+            <p class="subscribers">990.878 subscribers</p>
+
+            <p class="description">Bukan apa-apa, cuma channel curhat doang!<br/>Hati-hati, kena spam pos yang full typo.<br/> Donat & Kopi: qris <a href="https://t.me/beridukungan" target="_blank">@beridukungan</a></p>
+
+            <a href="https://t.me/kuyshare" class="view-in-telegram-button" target="_blank">VIEW IN TELEGRAM</a>
+
+            <p class="preview-text">Preview channel</p>
+            <p class="info-text">If you have <strong>Telegram</strong>, you can view and join <br><strong>KuyShare</strong> right away.</p>
+        </div>
+    </div>
+   <script src="//telegram.org/js/tgwallpaper.min.js?3"></script>
+</body>
+</html>
